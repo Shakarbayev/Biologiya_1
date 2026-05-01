@@ -1,0 +1,44 @@
+[
+  {
+    "week": 1,
+    "bookId": "bio_6",
+    "pages": "1-72",
+    "topics": "O'simlik hujayrasi, ildiz, poya, barg, fotosintez",
+    "testTarget": 80
+  },
+  {
+    "week": 2,
+    "bookId": "bio_6",
+    "pages": "73-144",
+    "topics": "Gul, meva, urug', ochiq/yopiq urug'lilar, qo'sh urug'lanish",
+    "testTarget": 100
+  },
+  {
+    "week": 3,
+    "bookId": "bio_7",
+    "pages": "1-88",
+    "topics": "Tiriklik xilma-xilligi, chuvalchanglar, bo'g'imoyoqlilar",
+    "testTarget": 80
+  },
+  {
+    "week": 4,
+    "bookId": "bio_7",
+    "pages": "89-176",
+    "topics": "Baliqlar, amfibiyalar, reptiliyalar, qushlar, sutemizuvchilar",
+    "testTarget": 100
+  },
+  {
+    "week": 5,
+    "bookId": "bio_9",
+    "pages": "1-96",
+    "topics": "Hujayra, DNK, RNK, oqsil biosintezi",
+    "testTarget": 100
+  },
+  {
+    "week": 6,
+    "bookId": "bio_9",
+    "pages": "97-192",
+    "topics": "Mitoz, meyoz, genetika, Mendel qonunlari",
+    "testTarget": 120
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "bio_6",
+    "title": "6-sinf Biologiya / Botanika",
+    "grade": 6,
+    "totalPages": 144,
+    "weeks": [1, 2],
+    "priority": "Juda muhim",
+    "description": "Botanika bazasini kuchaytirish: o'simlik organlari, sistematika, qo'sh urug'lanish.",
+    "sourceLinkId": "bio_6_source"
+  },
+  {
+    "id": "bio_7",
+    "title": "7-sinf Biologiya",
+    "grade": 7,
+    "totalPages": 176,
+    "weeks": [3, 4],
+    "priority": "Juda muhim",
+    "description": "Zoologiya, sistematika, hayvonlarda qon aylanish va nafas olish.",
+    "sourceLinkId": "bio_7_source"
+  },
+  {
+    "id": "bio_9",
+    "title": "9-sinf Biologiya",
+    "grade": 9,
+    "totalPages": 192,
+    "weeks": [5, 6],
+    "priority": "Eng muhim",
+    "description": "Hujayra biologiyasi, irsiyat va o'zgaruvchanlik asoslari.",
+    "sourceLinkId": "bio_9_source"
+  },
+  {
+    "id": "bio_10",
+    "title": "10-sinf Biologiya",
+    "grade": 10,
+    "totalPages": 200,
+    "weeks": [7, 8],
+    "priority": "Muhim",
+    "description": "Biologik sistemalar va qonuniyatlar, ekologiya.",
+    "sourceLinkId": "bio_10_source"
+  },
+  {
+    "id": "bio_11",
+    "title": "11-sinf Biologiya",
+    "grade": 11,
+    "totalPages": 240,
+    "weeks": [9, 11],
+    "priority": "Muhim",
+    "description": "Evolutsiya nazariyasi, biosfera haqida ta'limot.",
+    "sourceLinkId": "bio_11_source"
+  }
+]

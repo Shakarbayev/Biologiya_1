@@ -1,0 +1,33 @@
+[
+  {
+    "id": "g6_l001",
+    "grade": 6,
+    "moduleId": "botany_intro",
+    "title": "O'simlik hujayrasi",
+    "shortGoal": "O'simlik hujayrasining asosiy qismlarini tushunish",
+    "estimatedMinutes": 12,
+    "importance": "high",
+    "examRelevance": "Milliy sertifikatda hujayra tuzilishi savollarida uchraydi",
+    "lessonText": "O'simlik hujayrasi - bu barcha o'simliklarning asosiy qurilish birligidir. U hayvon hujayrasidan o'zining qalin hujayra qobig'i (tsellyuloza), yirik vakuolasi va xloroplastlari bilan ajralib turadi. Hujayra yadrosi irsiy ma'lumotni saqlaydi, xloroplastlar esa quyosh nuridan energiya olib, fotosintez jarayonini amalga oshiradi. Sitoplazma hujayra ichidagi barcha organoidlarni bog'lab turuvchi yarim suyuq muhitdir.",
+    "keyPoints": [
+      "Yadro irsiy axborotni saqlaydi",
+      "Xloroplast fotosintezda qatnashadi",
+      "Hujayra qobig'i shaklni saqlaydi"
+    ],
+    "terms": [
+      {
+        "term": "Xloroplast",
+        "definition": "Fotosintez sodir bo'ladigan, tarkibida xlorofill bo'lgan organoid."
+      },
+      {
+        "term": "Vakuola",
+        "definition": "Hujayra shirasi bilan to'lgan bo'shliq."
+      }
+    ],
+    "miniChecks": [
+      "O'simlik hujayrasini hayvon hujayrasidan ajratadigan 2 belgini ayting",
+      "Yadroning asosiy vazifasi nima?"
+    ],
+    "nextLessonId": "g6_l002"
+  }
+]

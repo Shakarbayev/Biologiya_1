@@ -1,0 +1,42 @@
+[
+  {
+    "id": "g6",
+    "title": "6-sinf Botanika",
+    "grade": 6,
+    "totalLessons": 60,
+    "description": "O'simliklar dunyosi, hujayra tuzilishi va sistematika.",
+    "sourceUrl": "https://maktab.uz"
+  },
+  {
+    "id": "g7",
+    "title": "7-sinf Zoologiya",
+    "grade": 7,
+    "totalLessons": 60,
+    "description": "Hayvonot dunyosi xilma-xilligi va fiziologiyasi.",
+    "sourceUrl": "https://maktab.uz"
+  },
+  {
+    "id": "g9",
+    "title": "9-sinf Sitologiya va Genetika",
+    "grade": 9,
+    "totalLessons": 60,
+    "description": "Hujayra nazariyasi va irsiyat qonunlari.",
+    "sourceUrl": "https://maktab.uz"
+  },
+  {
+    "id": "g10",
+    "title": "10-sinf Umumiy Biologiya",
+    "grade": 10,
+    "totalLessons": 50,
+    "description": "Evolutsiya, ekologiya va biosfera.",
+    "sourceUrl": "https://maktab.uz"
+  },
+  {
+    "id": "g11",
+    "title": "11-sinf Chuqurlashtirish",
+    "grade": 11,
+    "totalLessons": 50,
+    "description": "Molekulyar biologiya va biotexnologiya.",
+    "sourceUrl": "https://maktab.uz"
+  }
+]

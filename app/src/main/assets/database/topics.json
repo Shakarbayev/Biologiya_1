@@ -1,0 +1,53 @@
+[
+  {
+    "id": "botany_cell",
+    "bookId": "bio_6",
+    "week": 1,
+    "title": "O'simlik hujayrasi",
+    "pageStart": 5,
+    "pageEnd": 12,
+    "category": "Botanika",
+    "difficulty": "easy",
+    "importance": "high",
+    "readingChecklist": [
+      "Hujayra qobig'i va sitoplazma",
+      "Yadro va vakuola",
+      "Plastidalar: xloroplast, xromoplast, leykoplast"
+    ],
+    "afterReadingQuizCount": 10
+  },
+  {
+    "id": "botany_root",
+    "bookId": "bio_6",
+    "week": 1,
+    "title": "Ildiz tizimi",
+    "pageStart": 20,
+    "pageEnd": 28,
+    "category": "Botanika",
+    "difficulty": "medium",
+    "importance": "high",
+    "readingChecklist": [
+      "Ildiz turlari: asosiy, yon, qo'shimcha",
+      "Ildiz tizimlari: o'q ildiz va popuk ildiz",
+      "Ildizning zonalari"
+    ],
+    "afterReadingQuizCount": 15
+  },
+  {
+    "id": "botany_open_seed_plants",
+    "bookId": "bio_6",
+    "week": 2,
+    "title": "Ochiq urug'lilar",
+    "pageStart": 86,
+    "pageEnd": 92,
+    "category": "Botanika",
+    "difficulty": "medium",
+    "importance": "high",
+    "readingChecklist": [
+      "Ochiq urug'lilarda urug' qayerda joylashishini tushunish",
+      "Ginkgo, qarag'ay, archa misollarini bilish",
+      "Ochiq va yopiq urug'lilar farqini taqqoslash"
+    ],
+    "afterReadingQuizCount": 15
+  }
+]

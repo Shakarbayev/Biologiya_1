@@ -1,0 +1,50 @@
+[
+  {
+    "id": "botany_cell_easy_001",
+    "topicId": "botany_cell",
+    "category": "Botanika",
+    "difficulty": "easy",
+    "type": "multiple_choice",
+    "question": "O'simlik hujayrasining qaysi qismi rangsiz plastidalardan iborat?",
+    "options": [
+      "Xloroplast",
+      "Xromoplast",
+      "Leykoplast",
+      "Vakuola"
+    ],
+    "correctIndex": 2,
+    "explanation": "Leykoplastlar rangsiz plastidalar bo'lib, ular asosan zaxira oziq modda to'playdi."
+  },
+  {
+    "id": "botany_root_medium_001",
+    "topicId": "botany_root",
+    "category": "Botanika",
+    "difficulty": "medium",
+    "type": "multiple_choice",
+    "question": "Qaysi o'simliklarda popuk ildiz tizimi rivojlangan?",
+    "options": [
+      "G'o'za, no'xat",
+      "Bug'doy, makkajo'xori",
+      "Olma, o'rik",
+      "Lola, sachratqi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bir pallali o'simliklarda (bug'doy, makkajo'xori) popuk ildiz tizimi bo'ladi."
+  },
+  {
+    "id": "botany_open_seed_easy_001",
+    "topicId": "botany_open_seed_plants",
+    "category": "Botanika",
+    "difficulty": "easy",
+    "type": "multiple_choice",
+    "question": "Ochiq urug'lilarga qaysi o'simliklar kiradi?",
+    "options": [
+      "Olma, nok, gilos",
+      "Ginkgo, qarag'ay, archa",
+      "Bug'doy, sholi, makkajo'xori",
+      "Lola, piyoz, sarimsoq"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ginkgo, qarag'ay va archa ochiq urug'lilarga mansub. Ularning urug'i meva ichida yopiq holda emas, ochiq holatda rivojlanadi."
+  }
+]

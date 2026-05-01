@@ -1,0 +1,70 @@
+[
+  {
+    "id": "uzbmb_sample_test",
+    "title": "UZBMB biologiya namunaviy test",
+    "type": "official_sample",
+    "url": "https://uzbmb.uz/upload/file/pdf/milliytest/Biologiya_uz.pdf",
+    "sourceName": "UZBMB",
+    "isOfficial": true,
+    "openMode": "external_browser"
+  },
+  {
+    "id": "uzbmb_spec",
+    "title": "Biologiya milliy sertifikat spetsifikatsiyasi",
+    "type": "official_spec",
+    "url": "https://uzbmb.uz/upload/file/pdf/mtt/spetsifikatsiya/Biologiya_MS_%28Spetsifikatsiya%20yangi%29.pdf",
+    "sourceName": "UZBMB",
+    "isOfficial": true,
+    "openMode": "external_browser"
+  },
+  {
+    "id": "bio_6_source",
+    "bookId": "bio_6",
+    "title": "6-sinf Biologiya / Botanika source",
+    "type": "book_source",
+    "url": "https://kutubxonachi.uz/documents/kitob/tibbiyot/o-zbek/document/o-pratov/botanika-6-sinf/",
+    "sourceName": "Kutubxonachi",
+    "isOfficial": false,
+    "openMode": "external_browser"
+  },
+  {
+    "id": "bio_7_source",
+    "bookId": "bio_7",
+    "title": "7-sinf Biologiya source",
+    "type": "book_source",
+    "url": "https://zokirjon.com/wp-content/uploads/2025/02/7-sinf-biologiya-N.pdf",
+    "sourceName": "Zokirjon.com",
+    "isOfficial": false,
+    "openMode": "external_browser"
+  },
+  {
+    "id": "bio_9_source",
+    "bookId": "bio_9",
+    "title": "9-sinf Biologiya source",
+    "type": "book_source",
+    "url": "https://static.oliygoh.uz/uploads/4/biologiya_9_uzb.pdf",
+    "sourceName": "Oliygoh.uz",
+    "isOfficial": false,
+    "openMode": "external_browser"
+  },
+  {
+    "id": "bio_10_source",
+    "bookId": "bio_10",
+    "title": "10-sinf Biologiya source",
+    "type": "book_source",
+    "url": "https://iht.uz/download/books/10klass/Biologiya%2010%20sinf.pdf",
+    "sourceName": "IHT.uz",
+    "isOfficial": false,
+    "openMode": "external_browser"
+  },
+  {
+    "id": "bio_11_source",
+    "bookId": "bio_11",
+    "title": "11-sinf Biologiya source",
+    "type": "book_source",
+    "url": "https://www.uzedu.online/books/1475/1475-2ddae.pdf",
+    "sourceName": "UZEDU.ONLINE",
+    "isOfficial": false,
+    "openMode": "external_browser"
+  }
+]

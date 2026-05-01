@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.myapplication.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_plan"
+        android:name="com.example.myapplication.ui.plan.PlanFragment"
+        android:label="Reja"
+        tools:layout="@layout/fragment_plan">
+        <action
+            android:id="@+id/action_plan_to_weekDetail"
+            app:destination="@id/weekDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_books"
+        android:name="com.example.myapplication.ui.books.BooksFragment"
+        android:label="Kitoblar"
+        tools:layout="@layout/fragment_books">
+        <action
+            android:id="@+id/action_books_to_topics"
+            app:destination="@id/topicsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_quiz"
+        android:name="com.example.myapplication.ui.quiz.QuizSetupFragment"
+        android:label="Test"
+        tools:layout="@layout/fragment_quiz_setup">
+        <action
+            android:id="@+id/action_quizSetup_to_quiz"
+            app:destination="@id/quizFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_stats"
+        android:name="com.example.myapplication.ui.stats.ProgressFragment"
+        android:label="Statistika"
+        tools:layout="@layout/fragment_progress" />
+
+    <fragment
+        android:id="@+id/weekDetailFragment"
+        android:name="com.example.myapplication.ui.plan.WeekDetailFragment"
+        android:label="Hafta tafsiloti" />
+
+    <fragment
+        android:id="@+id/topicsFragment"
+        android:name="com.example.myapplication.ui.books.TopicsFragment"
+        android:label="Mavzular">
+        <action
+            android:id="@+id/action_topics_to_lesson"
+            app:destination="@id/lessonFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/lessonFragment"
+        android:name="com.example.myapplication.ui.books.LessonFragment"
+        android:label="Dars" />
+
+    <fragment
+        android:id="@+id/quizFragment"
+        android:name="com.example.myapplication.ui.quiz.QuizFragment"
+        android:label="Quiz">
+        <action
+            android:id="@+id/action_quiz_to_result"
+            app:destination="@id/resultFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/resultFragment"
+        android:name="com.example.myapplication.ui.quiz.ResultFragment"
+        android:label="Natija" />
+
+    <fragment
+        android:id="@+id/mistakesFragment"
+        android:name="com.example.myapplication.ui.quiz.MistakesFragment"
+        android:label="Xatolar" />
+
+    <fragment
+        android:id="@+id/weeklyReportFragment"
+        android:name="com.example.myapplication.ui.stats.WeeklyReportFragment"
+        android:label="Haftalik Hisobot" />
+
+</navigation>

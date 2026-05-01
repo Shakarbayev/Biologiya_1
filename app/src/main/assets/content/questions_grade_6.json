@@ -1,0 +1,20 @@
+[
+  {
+    "id": "g6_l001_easy_001",
+    "lessonId": "g6_l001",
+    "grade": 6,
+    "topic": "O'simlik hujayrasi",
+    "difficulty": "easy",
+    "type": "single_choice",
+    "questionText": "Fotosintez asosan qaysi organoidda sodir bo'ladi?",
+    "options": ["Mitoxondriya", "Xloroplast", "Ribosoma", "Lizosoma"],
+    "correctIndex": 1,
+    "explanation": "Xloroplast tarkibida xlorofill bo'lib, fotosintez jarayonini amalga oshiradi.",
+    "wrongAnswerExplanations": {
+      "0": "Mitoxondriya energiya almashinuvida muhim, fotosintezda emas.",
+      "2": "Ribosoma oqsil sintez qiladi.",
+      "3": "Lizosoma hazm qilish fermentlariga ega."
+    },
+    "examSkill": "organelle_function"
+  }
+]
